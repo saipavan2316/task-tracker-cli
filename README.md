@@ -1,5 +1,10 @@
 # Task Tracker CLI
 
+Project URL: https://roadmap.sh/projects/task-tracker
+
+A simple command-line Task Tracker application built with Python.
+# Task Tracker CLI
+
 A simple command-line Task Tracker application built with Python. This project allows users to manage tasks directly from the terminal and stores task data in a JSON file.
 
 ## Features
